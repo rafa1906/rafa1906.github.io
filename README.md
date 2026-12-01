@@ -4,19 +4,21 @@
 
 I'm a third-year Computer Science PhD student at [Carnegie Mellon University (CMU)](https://www.cmu.edu/) and [Instituto Superior Técnico (IST)](https://tecnico.ulisboa.pt/en/), supported by a [CMU Portugal Dual Degree PhD](https://cmuportugal.org/dual-degree-phd/) fellowship. I'm co-advised by Profs. [José Fragoso Santos](https://web.ist.utl.pt/jose.fragoso/), [Limin Jia](https://www.andrew.cmu.edu/user/liminjia/) and [Pedro Adão](https://www.math.tecnico.ulisboa.pt/~padao/).
 
-My research primarily applies program analysis and formal methods to problems in software and web security. Most recently, I’ve been building robust analysis tools for detecting vulnerabilities in JavaScript code.
+I'm broadly interested in software security and formal methods, particularly in program analysis and in combining it with AI to build tools that help developers efficiently analyze real-world software. Most recently, I've been building robust analysis tools for detecting vulnerabilities in JavaScript code.
 
-I hold an MSc in Computer Science and Engineering from [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/). I've also interned at [Amazon Web Services (AWS)](https://aws.amazon.com/) as an Applied Scientist Intern working on Automated Reasoning checks for [Amazon Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/), worked on fairness in Machine Learning as a Research Assistant at [INESC-ID](https://www.inesc-id.pt/), and served as a TA in multiple courses.
+I hold an MSc in Computer Science and Engineering from [Instituto Superior Técnico](https://tecnico.ulisboa.pt/en/). I've also interned at [Amazon Web Services (AWS)](https://aws.amazon.com/) as an Applied Scientist Intern working on Automated Reasoning checks for [Amazon Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/), worked on fairness in Machine Learning as a Research Assistant at [INESC-ID](https://www.inesc-id.pt/), and served as a TA in multiple courses at CMU and IST.
 
 You can find my CV [here](static/docs/cv.pdf).
 
 ## PUBLICATIONS <span class="scholar">(<a href="https://scholar.google.pt/citations?user=bxUKyLQAAAAJ&hl=en" style="color:inherit">Google Scholar</a>)</span>
 
-* **R. Gonçalves**, F. Ramos, P. Adão, J. Fragoso Santos. *Specification-Driven Generation of Summaries for Symbolic Execution*. In: ESOP 2026. [[DOI](https://doi.org/10.1007/978-3-032-22720-1_11)] [[PDF](static/docs/esop26/paper.pdf)] [[Slides](static/docs/esop26/slides.pdf)]
+* **R. Gonçalves**, F. Ramos, P. Adão, J. Fragoso Santos. *Specification-Driven Generation of Summaries for Symbolic Execution*. In: ESOP 2026. [[DOI](https://doi.org/10.1007/978-3-032-22720-1_11)] [[PDF](static/docs/esop26/paper.pdf)] [[Slides](static/docs/esop26/slides.pdf)] [[Poster](static/docs/ecoop23/poster.pdf)]
 
 * **R. Gonçalves**, F. Gouveia, I. Lynce, J. Fragoso Santos. *Proxy Attribute Discovery in Machine Learning Datasets via Inductive Logic Programming*. In: TACAS 2025. [[DOI](https://doi.org/10.1007/978-3-031-90653-4_17)] [[PDF](static/docs/tacas25/paper.pdf)] [[Slides](static/docs/tacas25/slides.pdf)]
 
-* **R. Gonçalves**, F. Ramos, P. Adão, J. Fragoso Santos. *Poster: Specification-Driven Synthesis of Summaries for Symbolic Execution*. Presented at: ISSTA/ECOOP 2023. [[Poster](static/docs/ecoop23/poster.pdf)]
+### Posters
+
+* **R. Gonçalves**, J. Pereira, P. Adão, J. Fragoso Santos, L. Jia. *How Deep Does It Go? Detecting Prototype Pollution in Node.js Applications*. Presented at: CyLab Partners Conference 2026. [[Poster](static/docs/cylab26/poster.pdf)]
 
 ### Theses
 
@@ -30,7 +32,11 @@ Previously, I worked on the [RIGA](https://doi.org/10.54499/2022.03537.PTDC) pro
 
 ### Teaching
 
-I've served as a TA in these courses at [IST](https://tecnico.ulisboa.pt/en/):
+I've served as a TA in these courses at [CMU](https://www.cmu.edu/):
+
+* **Introduction to Computer Security (BSc)** [[Fall 2026](https://www.andrew.cmu.edu/course/18-330/2026f/)]
+
+And these at [IST](https://tecnico.ulisboa.pt/en/):
 
 * **Highly Dependable Systems (MSc)** [[Spring 2023](https://fenix.tecnico.ulisboa.pt/disciplinas/SDTF2/2022-2023/2-semestre), [Spring 2024](https://fenix.tecnico.ulisboa.pt/disciplinas/SDTF23/2023-2024/2-semestre)]
 * **Compilers (BSc)** [[Summer 2024](https://fenix.tecnico.ulisboa.pt/disciplinas/Com23/2023-2024/2-semestre)]
